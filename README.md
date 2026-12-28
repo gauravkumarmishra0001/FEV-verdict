@@ -269,7 +269,7 @@ FEV-verdict/
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/gauravkumarmishra0001/FEV-verdict.git
 cd FEV-verdict
 ```
 
@@ -371,3 +371,4 @@ It can be used to inspect available endpoints, request schemas, and responses.
 ## License
 
 See the repository for licensing information.
+
